@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Esqueci minha senha</title>
+</head>
+<body>
+
+<style>
+body{
+    background-color: rgb(167,167,167);
+    margin: 0;
+}
+
+h1{
+    text-align: center;
+}
+
+hr{
+    border: none;
+    height: 3px;
+    background: black;
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: calc(100vh - 70px);
+    gap: 20px;
+}
+
+input{
+    width: 300px;
+    height: 50px;
+    border: 2px solid black;
+    border-radius: 10px;
+    text-align: center;
+    font-size: 25px;
+}
+
+button{
+    width: 200px;
+    height: 45px;
+    border: 2px solid black;
+    border-radius: 10px;
+    font-size: 25px;
+}
+
+::placeholder{
+    color: rgb(184,184,184);
+}
+</style>
+
+<h1>Esqueci minha senha</h1>
+<hr>
+
+<div class="container">
+    <input type="text" placeholder="Matrícula">
+    <input type="text" placeholder="Nova senha">
+    <input type="password" placeholder="Confirmar senha">
+    <a href="telaprincipal.html"><button>Alterar & Logar</button></a>
+</div>
+
+</body>
+</html>

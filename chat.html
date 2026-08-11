@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chat da Turma</title>
+
+<style>
+*{
+    box-sizing: border-box;
+}
+
+body{
+    background-color: rgb(167,167,167);
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h1{
+    text-align: center;
+}
+
+hr{
+    border: none;
+    height: 3px;
+    background: black;
+}
+
+.topo{
+    display: flex;
+    justify-content: center;
+    margin: 20px 0;
+}
+
+.sair{
+    width: 150px;
+    height: 45px;
+    border: 2px solid black;
+    border-radius: 10px;
+    background: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.sair:hover{
+    background: rgb(235,235,235);
+}
+
+.chat{
+    width: 350px;
+    margin: 0 auto 30px auto;
+    border: 2px solid black;
+    border-radius: 10px;
+    background: #e5ddd5;
+    overflow: hidden;
+}
+
+.chatHeader{
+    background: rgb(52, 29, 255);
+    color: white;
+    padding: 12px 15px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.mensagens{
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-height: 300px;
+}
+
+.msg{
+    max-width: 75%;
+    padding: 8px 12px;
+    border-radius: 10px;
+    font-size: 14px;
+    position: relative;
+}
+
+.recebida{
+    background: white;
+    align-self: flex-start;
+    border-bottom-left-radius: 0;
+}
+
+.enviada{
+    background: rgb(220, 248, 198);
+    align-self: flex-end;
+    border-bottom-right-radius: 0;
+}
+
+.nome{
+    font-size: 12px;
+    font-weight: bold;
+    color: rgb(52, 29, 255);
+    margin-bottom: 2px;
+}
+
+.hora{
+    font-size: 10px;
+    color: gray;
+    text-align: right;
+    margin-top: 3px;
+}
+
+.entrada{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px;
+    background: rgb(240,240,240);
+    border-top: 2px solid black;
+}
+
+.anexo{
+    width: 38px;
+    height: 38px;
+    border: 2px solid black;
+    border-radius: 50%;
+    background: white;
+    font-size: 18px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.anexo:hover{
+    background: rgb(235,235,235);
+}
+
+.entrada input{
+    flex: 1;
+    height: 38px;
+    border: 2px solid black;
+    border-radius: 20px;
+    padding: 0 15px;
+    font-size: 14px;
+}
+
+.enviar{
+    width: 38px;
+    height: 38px;
+    border: 2px solid black;
+    border-radius: 50%;
+    background: rgb(52, 29, 255);
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.enviar:hover{
+    background: rgb(40, 20, 200);
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>Chat da Turma</h1>
+<hr>
+
+<div class="topo">
+<button class="sair" onclick="location.href='telaprincipal.html'">Sair do Chat</button>
+</div>
+
+<div class="chat">
+
+    <div class="chatHeader">Roedores de fio 2° ano</div>
+
+    <div class="mensagens">
+
+        <div class="msg recebida">
+            <div class="nome">Gagau</div>
+            Gente, alguém sabe se a prova de matemática vai cair tudo do capítulo 5?
+            <div class="hora">08:12</div>
+        </div>
+
+        <div class="msg recebida">
+            <div class="nome">Jão</div>
+            Acho que sim, o professor falou que ia focar nisso
+            <div class="hora">08:13</div>
+        </div>
+
+        <div class="msg enviada">
+            Verdade, ele até mandou uma lista de exercícios extra
+            <div class="hora">08:15</div>
+        </div>
+
+        <div class="msg recebida">
+            <div class="nome">Gagau</div>
+            Manda pra gente aí!
+            <div class="hora">08:16</div>
+        </div>
+
+        <div class="msg enviada">
+            Segue o arquivo
+            <div class="hora">08:17</div>
+        </div>
+
+        <div class="msg recebida">
+            <div class="nome">Jão</div>
+            Vlw demais!
+            <div class="hora">08:18</div>
+        </div>
+
+    </div>
+
+    <div class="entrada">
+        <div class="anexo">📎</div>
+        <input type="text" placeholder="Digite uma mensagem...">
+        <button class="enviar">➤</button>
+    </div>
+
+</div>
+
+</body>
+</html>
